@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <defs><linearGradient id="a" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#79caff"/><stop offset="1" stop-color="#396eff"/></linearGradient></defs>
+  <path fill="url(#a)" fill-rule="evenodd" d="M2 6h10c10 0 17 6.5 17 16s-7 16-17 16H2zm7 6.5v19h3c6 0 10-3.7 10-9.5s-4-9.5-10-9.5z"/>
+  <path fill="url(#a)" d="M23 6h2c10 0 17 6.5 17 16s-7 16-17 16h-2c2.8-1.7 5-4.3 6.5-7.3C33 29.4 35 26.1 35 22s-2-7.4-5.5-8.7C28 10.3 25.8 7.7 23 6z"/>
+</svg>
